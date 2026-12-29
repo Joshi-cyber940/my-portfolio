@@ -422,7 +422,7 @@ footer {
         padding: 15px;
         border-radius: 10px;
         flex-direction: column;
-        gap: 12px;
+        gap: 15px;
         z-index: 1000;
         
     }
@@ -440,13 +440,13 @@ footer {
     nav a{
         display: block;
         margin: 0;
-        padding: 10px 45px;
+        padding: 12px 55px;
         background-color: #1a2c49;
         color: #f8fafc;
         border-radius: 8px;
         text-align: center;
         min-width: 120px;
-        font-weight: 100;
+        font-weight: none;
         font-size: 14px;
     }
     nav a:hover{
