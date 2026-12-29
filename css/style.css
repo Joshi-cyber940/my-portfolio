@@ -43,7 +43,6 @@ section{
     padding: 25px;
     margin: 0 auto;
     max-width: 1150px;
-    margin-bottom: 60px;
 }
 /*main section {
     display: none;
@@ -458,7 +457,7 @@ footer {
         color: #3b82f6;
     }
     .home{
-        min-height: 100vh;
+        min-height: 87vh;
         padding: 15px;
     }
     h1{
@@ -475,6 +474,9 @@ footer {
         gap: 1px;
         margin-top: 30px;
         padding: 0;
+    }
+    .h5{
+        margin-top: 100px;
     }
     .refer{
         text-align: center;
