@@ -17,7 +17,7 @@ document.addEventListener("click", function(event){
 
 //WHATSAPP CONFIGURATION
 
-const whatsappNumber = "2348063512955"
+const whatsappNumber = "2349018355919"
 
 //CONTACT FORM
 
